@@ -1,0 +1,5 @@
+Welcome to **GodelTech.StoryLine.Wiremock** is client library for [Wiremock](http://wiremock.org/) tool which is compatible with [GodelTech.StoryLine](https://github.com/GodelTech/GodelTech.StoryLine) framework. Library communicates with Wiremock using [REST API](http://wiremock.org/docs/stubbing/). Primary purpose of **GodelTech.StoryLine.Wiremock** is stubs for dependencies of tested service. In addition to stubbing library allows to validate that stub were invoked (this functionality is also provided by Wiremock tool).
+
+The following projects may be also useful during development of tests using **GodelTech.StoryLine.Wiremock**:
+* [GodelTech.StoryLine.Rest](https://www.nuget.org/packages/GodelTech.StoryLine.Rest/) provides set of actions and expectations which allow to define HTTP requests and HTTP response expectations using fluent syntax.
+* [GodelTech.StoryLine.Utils](https://www.nuget.org/packages/GodelTech.StoryLine.Utils/) contains set of helper actions and expectations which can simplify such activities as artifact expectation development, waiting for results, transformation of artifacts and etc.
